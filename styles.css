@@ -1,0 +1,19 @@
+.bg-custom {
+  background-color: #f4d04e;
+}
+
+.custom-color {
+  color: #6b6b6b;
+}
+
+* {
+  font-family: "Figtree", sans-serif;
+}
+
+h1:hover {
+  color: #f4d04e;
+}
+
+h1:focus {
+  color: #f4d04e;
+}
