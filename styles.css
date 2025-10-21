@@ -4,6 +4,10 @@
 
 .custom-color {
   color: #6b6b6b;
+} 
+
+.custom-shadow{
+  box-shadow: 8px 8px #000000;
 }
 
 * {
